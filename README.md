@@ -1,9 +1,9 @@
 <p>
   <a href="./profile.json"><picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="./assets/editor/profile-compact-static.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/editor/profile-static.svg">
-    <source media="(max-width: 680px)" srcset="./assets/editor/profile-compact.svg">
-    <img src="./assets/editor/profile.svg" width="100%" align="top" alt="Diego Collao, Software Engineer and Tech Lead in Santiago, Chile. I work on developer tools, AI agents and distributed systems.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="./assets/editor/profile-pane-compact-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/editor/profile-pane-static.svg">
+    <source media="(max-width: 680px)" srcset="./assets/editor/profile-pane-compact.svg">
+    <img src="./assets/editor/profile-pane.svg" width="100%" align="top" alt="Diego Collao, Software Engineer and Tech Lead in Santiago, Chile. I work on developer tools, AI agents and distributed systems.">
   </picture></a>
   <a href="./projects.md"><picture>
     <source media="(max-width: 680px)" srcset="./assets/editor/projects-compact.svg">
