@@ -17,9 +17,9 @@
     <source media="(max-width: 680px)" srcset="./assets/editor/project-physics-compact.svg">
     <img src="./assets/editor/project-physics.svg" width="100%" align="top" alt="Physics Sandbox — Simulate gravity in your browser.">
   </picture></a>
-  <a href="./projects.md#project-template"><picture>
-    <source media="(max-width: 680px)" srcset="./assets/editor/project-starter-compact.svg">
-    <img src="./assets/editor/project-starter.svg" width="100%" align="top" alt="Project Template (private) — React, TypeScript and an optional Go API. Open the project overview.">
+  <a href="https://github.com/DCCollao/Mask-RCNN-Instance-Segmentation"><picture>
+    <source media="(max-width: 680px)" srcset="./assets/editor/project-mask-compact.svg">
+    <img src="./assets/editor/project-mask.svg" width="100%" align="top" alt="Mask R-CNN — Segment objects in road scenes.">
   </picture></a>
 </p>
 
@@ -29,7 +29,6 @@
 I build software from the data model to the interface. I work with TypeScript, React, Node.js, Python, Go and SQL, with a focus on reliable cloud systems, automated testing and evaluating AI agents.
 
 - [Nemi](https://nemi.cl/) — I co-built this scheduling and patient communication platform at Satoru Tech.
-- [Mask R-CNN](https://github.com/DCCollao/Mask-RCNN-Instance-Segmentation) — A university project adapting instance segmentation to road scenes with TensorFlow and Keras.
 
 </details>
 
@@ -39,11 +38,11 @@ I write about [software and AI](https://madebydiego.dev/#notes) and build small 
 
 I’m into cars (I drive a manual Swift Sport), Chilean rap and fragrances. If you want to talk games, ask me about unusual ARAM builds, Teamfight Tactics or Pokémon.
 
-## Meet Murry
+## Meet Murri
 
-<img align="left" src="./assets/murry.png" width="96" height="96" alt="Pixel portrait of Murry, my tabby cat with a white ruff and a single fang">
+<img align="left" src="./assets/murry.png" width="96" height="96" alt="Pixel portrait of Murri, my tabby cat with a white ruff and a single fang">
 
-This is Murry, my cat. I turned one of my photos of him into pixel art.
+This is Murri, my cat. I turned one of my photos of her into pixel art.
 
 That look? **Changes requested.**
 
