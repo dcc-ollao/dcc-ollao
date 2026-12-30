@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>Physics Sandbox</title>
+  <defs>
+    <linearGradient id="p" x2=".76" y2="1">
+      <stop stop-color="#fb8b4b"/><stop offset="1" stop-color="#ab2450"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#p)"/>
+  <circle cx="24" cy="24" r="10" fill="#ffdb8f"/>
+  <ellipse cx="24" cy="24" rx="20" ry="6" transform="rotate(-35 24 24)" stroke="#fff" stroke-width="2" fill="none"/>
+  <circle cx="11" cy="14" r="2.5" fill="#fff"/>
+</svg>

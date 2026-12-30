@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 401" width="480" height="401" fill="#e5ecfc" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15">
+  <title>Diego Collao · profile.json</title>
+  <desc>Software Engineer and Tech Lead in Santiago, Chile. Developer tools, AI agents and distributed systems.</desc>
+  <defs><clipPath id="window"><rect width="480" height="401" rx="14"/></clipPath></defs>
+  <g clip-path="url(#window)">
+  <rect width="480" height="401" fill="#121721"/>
+  <rect width="480" height="42" fill="#191f2b"/>
+  <circle cx="22" cy="21" r="5.6" fill="#ff675d"/>
+  <circle cx="41" cy="21" r="5.6" fill="#ffc446"/>
+  <circle cx="60" cy="21" r="5.6" fill="#45d46d"/>
+  <text x="240" y="26" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="14" fill="#b1bbcf">dcc-ollao</text>
+  <g transform="translate(0 42)">
+    <rect x="0" width="480" height="38" fill="#0c111a"/>
+    <rect width="152" height="38" fill="#121721"/>
+    <rect width="152" height="2" fill="#67bdff"/>
+    <text x="18" y="24" font-family="monospace" fill="#fbcc60">{ }</text>
+    <text x="55" y="24" fill="#edf4ff">profile.json</text>
+  </g>
+  <path d="M0 42H480" stroke="#283143"/>
+  <g font-size="16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" fill="#d6dfff">
+    <text y="111" x="28" text-anchor="end" fill="#8997b0">1</text>
+    <text y="111" x="43" xml:space="preserve">{</text>
+    <text y="137" x="28" text-anchor="end" fill="#8997b0">2</text>
+    <text y="137" x="43" xml:space="preserve">  <tspan fill="#93e5dc">"name"</tspan>: <tspan fill="#ffba98">"Diego Collao"</tspan>,</text>
+    <text y="163" x="28" text-anchor="end" fill="#8997b0">3</text>
+    <text y="163" x="43" xml:space="preserve">  <tspan fill="#93e5dc">"role"</tspan>: <tspan fill="#ffba98">"Software Engineer &amp; Tech Lead"</tspan>,</text>
+    <text y="189" x="28" text-anchor="end" fill="#8997b0">4</text>
+    <text y="189" x="43" xml:space="preserve">  <tspan fill="#93e5dc">"location"</tspan>: <tspan fill="#ffba98">"Santiago, Chile"</tspan>,</text>
+    <text y="215" x="28" text-anchor="end" fill="#8997b0">5</text>
+    <text y="215" x="43" xml:space="preserve">  <tspan fill="#93e5dc">"focus"</tspan>: [</text>
+    <text y="241" x="28" text-anchor="end" fill="#8997b0">6</text>
+    <text y="241" x="43" xml:space="preserve">    <tspan fill="#ffba98">"Developer tools"</tspan>,</text>
+    <text y="267" x="28" text-anchor="end" fill="#8997b0">7</text>
+    <text y="267" x="43" xml:space="preserve">    <tspan fill="#ffba98">"AI agents"</tspan>,</text>
+    <text y="293" x="28" text-anchor="end" fill="#8997b0">8</text>
+    <text y="293" x="43" xml:space="preserve">    <tspan fill="#ffba98">"Distributed systems"</tspan></text>
+    <text y="319" x="28" text-anchor="end" fill="#8997b0">9</text>
+    <text y="319" x="43" xml:space="preserve">  ]</text>
+    <text y="345" x="28" text-anchor="end" fill="#8997b0">10</text>
+    <text y="345" x="43" xml:space="preserve">}</text>
+  </g>
+  <g transform="translate(0 371)" font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="13" fill="#eef6ff">
+    <rect width="480" height="34" fill="#234d96"/>
+    <g transform="translate(18 7)" stroke="#ecf3ff" stroke-width="1.5" fill="none">
+      <path d="M2 4v8m0-2q0-3 4-3t4-3"/><circle cx="2" cy="2" r="2"/><circle cx="10" cy="2" r="2"/><circle cx="2" cy="14" r="2"/>
+    </g>
+    <text x="39" y="20">main</text>
+    <text text-anchor="end" x="462" y="20" xml:space="preserve">UTF-8    { } JSON</text>
+  </g>
+  </g>
+  <rect x=".5" y=".5" width="479" height="400" rx="14" fill="none" stroke="#263042"/>
+</svg>

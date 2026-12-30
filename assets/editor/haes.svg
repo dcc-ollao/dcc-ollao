@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>HAES Core</title>
+  <defs>
+    <linearGradient id="h" x2=".76" y2="1">
+      <stop stop-color="#9184ff"/><stop offset="1" stop-color="#3422a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#h)"/>
+  <path d="M10 14L17 10V24L31 16V11L38 7V34L31 38V24L17 32V37L10 41Z" fill="#fff"/>
+  <path d="M17 24L31 16V24L17 32Z" fill="#9de5ff"/>
+</svg>
