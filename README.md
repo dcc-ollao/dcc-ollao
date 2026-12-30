@@ -34,15 +34,17 @@ I build software from the data model to the interface. I work with TypeScript, R
 
 ## Outside work
 
-I write about [software and AI](https://madebydiego.dev/#notes) and build small projects to test ideas. Away from the keyboard, I shoot concerts and sports on a Canon R50, edit in Lightroom and train for strength.
+I lift weights, take photos with my Canon R50 and edit them in Lightroom. I’m also into Chilean rap, fragrances and Pokémon.
 
-I’m into cars (I drive a manual Swift Sport), Chilean rap and fragrances. If you want to talk games, ask me about unusual ARAM builds, Teamfight Tactics or Pokémon.
+I drive a manual Swift Sport and built Torque Lab to see how different upgrades stack up in a race. I also made Amigodle, a game for my friends from university.
 
-## Meet Murri
+I write about [software and AI](https://madebydiego.dev/#notes).
 
-<img align="left" src="./assets/murry.png" width="96" height="96" alt="Pixel portrait of Murri, my tabby cat with a white ruff and a single fang">
+## Meet Murry
 
-This is Murri, my cat. I turned one of my photos of her into pixel art.
+<img align="left" src="./assets/murry.png" width="96" height="96" alt="Pixel portrait of Murry, my tabby cat with a white ruff and a single fang">
+
+This is Murry, my cat. I turned one of my photos of her into pixel art.
 
 That look? **Changes requested.**
 
