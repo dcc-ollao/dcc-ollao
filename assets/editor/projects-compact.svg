@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="106" preserveAspectRatio="none" viewBox="0 0 480 106" fill="#e5ecfc" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="16">
+  <title>projects.md · Projects</title>
+
+  <g>
+    <rect width="480" height="106" fill="#121721"/>
+
+    <path d="M.5 0V106M479.5 0V106" stroke="#263042"/>
+    <g transform="translate(0 0)">
+      <rect width="480" height="39" fill="#0c111a"/>
+      <rect width="154" height="39" fill="#121721"/>
+      <path d="M0 .5H480" stroke="#39445a"/>
+      <rect width="154" height="2" y="1" fill="#74bcff"/>
+      <path transform="translate(19 15)" d="M0 10V0l4 6 4-6v10m8-10v10m-4-4 4 4 4-4" fill="none" stroke="#74bcff" stroke-width="1.8"/>
+      <text x="54" y="25" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#edf4ff">projects.md</text>
+    </g>
+    <text x="28" y="70" text-anchor="end" font-size="15" fill="#8b9ab3">1</text>
+    <text x="43" y="70" font-weight="bold" font-size="19"><tspan fill="#74bcff"># </tspan><tspan fill="#f0f4ff">Projects</tspan></text>
+    <text x="28" y="97" text-anchor="end" font-size="15" fill="#7486a3">2</text>
+  </g>
+</svg>

@@ -1,28 +1,27 @@
-<a href="./profile.json">
-  <picture>
+<p>
+  <a href="./profile.json"><picture>
     <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="./assets/editor/profile-compact-static.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/editor/profile-static.svg">
     <source media="(max-width: 680px)" srcset="./assets/editor/profile-compact.svg">
-    <img src="./assets/editor/profile.svg" width="100%" alt="Diego Collao, Software Engineer and Tech Lead in Santiago, Chile. I work on developer tools, AI agents and distributed systems.">
-  </picture>
-</a>
-
-### # Projects
-
-<a href="https://github.com/dcc-ollao/haes-core"><img align="left" width="42" height="42" src="./assets/editor/haes.svg" alt=""></a>
-
-**[HAES Core ↗](https://github.com/dcc-ollao/haes-core)**  
-Workflows for Codex and Claude Code.
-
-<a href="https://github.com/dcc-ollao/physics-sandbox"><img align="left" width="42" height="42" src="./assets/editor/physics.svg" alt=""></a>
-
-**[Physics Sandbox ↗](https://github.com/dcc-ollao/physics-sandbox)**  
-Simulate gravity in your browser.
-
-<a href="https://github.com/dcc-ollao/serverless-product-starter"><img align="left" width="42" height="42" src="./assets/editor/starter.svg" alt=""></a>
-
-**[Serverless Product Starter ↗](https://github.com/dcc-ollao/serverless-product-starter)**  
-React + TypeScript, optional Go API.
+    <img src="./assets/editor/profile.svg" width="100%" align="top" alt="Diego Collao, Software Engineer and Tech Lead in Santiago, Chile. I work on developer tools, AI agents and distributed systems.">
+  </picture></a>
+  <a href="./projects.md"><picture>
+    <source media="(max-width: 680px)" srcset="./assets/editor/projects-compact.svg">
+    <img src="./assets/editor/projects.svg" width="100%" align="top" alt="Projects · Open projects.md">
+  </picture></a>
+  <a href="https://github.com/dcc-ollao/haes-core"><picture>
+    <source media="(max-width: 680px)" srcset="./assets/editor/project-haes-compact.svg">
+    <img src="./assets/editor/project-haes.svg" width="100%" align="top" alt="HAES Core — Workflows for Codex and Claude Code.">
+  </picture></a>
+  <a href="https://github.com/dcc-ollao/physics-sandbox"><picture>
+    <source media="(max-width: 680px)" srcset="./assets/editor/project-physics-compact.svg">
+    <img src="./assets/editor/project-physics.svg" width="100%" align="top" alt="Physics Sandbox — Simulate gravity in your browser.">
+  </picture></a>
+  <a href="https://github.com/dcc-ollao/serverless-product-starter"><picture>
+    <source media="(max-width: 680px)" srcset="./assets/editor/project-starter-compact.svg">
+    <img src="./assets/editor/project-starter.svg" width="100%" align="top" alt="Serverless Product Starter — React + TypeScript, optional Go API.">
+  </picture></a>
+</p>
 
 <details>
 <summary>More projects &amp; background</summary>

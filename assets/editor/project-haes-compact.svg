@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="83" preserveAspectRatio="none" viewBox="0 0 480 83" fill="#e5ecfc" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="16">
+  <title>HAES Core · Workflows for Codex and Claude Code.</title>
+
+  <g>
+    <rect width="480" height="83" fill="#121721"/>
+
+    <path d="M.5 0V83M479.5 0V83" stroke="#263042"/>
+    <text x="28" y="18" text-anchor="end" font-size="15" fill="#8b9ab3">3</text>
+    <text x="43" y="18" fill="#74bcff" font-weight="bold">##</text>
+    <g transform="translate(71 0) scale(0.5)">
+      <defs>
+    <linearGradient id="h" x2=".76" y2="1">
+      <stop stop-color="#9184ff"/><stop offset="1" stop-color="#3422a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#h)"/>
+  <path d="M10 14L17 10V24L31 16V11L38 7V34L31 38V24L17 32V37L10 41Z" fill="#fff"/>
+  <path d="M17 24L31 16V24L17 32Z" fill="#9de5ff"/>
+    </g>
+    <text x="104" y="18" fill="#93e5dc" font-weight="bold" textLength="86.4" lengthAdjust="spacingAndGlyphs">HAES Core</text>
+    <path d="M0 11L11 0H2M11 0v9" fill="none" stroke="#74bcff" stroke-linecap="round" stroke-width="2" transform="translate(200.4 6)"/>
+    <text x="28" y="47" text-anchor="end" font-size="15" fill="#8b9ab3">4</text>
+    <text x="43" y="47" fill="#c4cee0" font-size="16">Workflows for Codex and Claude Code.</text>
+    <text x="28" y="74" text-anchor="end" font-size="15" fill="#7486a3">5</text>
+  </g>
+</svg>

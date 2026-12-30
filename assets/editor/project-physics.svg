@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="92" preserveAspectRatio="none" viewBox="0 0 860 92" fill="#e5ecfc" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="19">
+  <title>Physics Sandbox · Simulate gravity in your browser.</title>
+
+  <g>
+    <rect width="860" height="92" fill="#121721"/>
+    <rect width="201" height="92" fill="#0d1119"/><path d="M201 0V92" stroke="#283043"/>
+    <path d="M.5 0V92M859.5 0V92" stroke="#263042"/>
+    <text x="250" y="21" text-anchor="end" font-size="18" fill="#8b9ab3">6</text>
+    <text x="271" y="21" fill="#74bcff" font-weight="bold">##</text>
+    <g transform="translate(305 0) scale(0.5833333333333334)">
+      <defs>
+    <linearGradient id="p" x2=".76" y2="1">
+      <stop stop-color="#fb8b4b"/><stop offset="1" stop-color="#ab2450"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#p)"/>
+  <circle cx="24" cy="24" r="10" fill="#ffdb8f"/>
+  <ellipse cx="24" cy="24" rx="20" ry="6" transform="rotate(-35 24 24)" stroke="#fff" stroke-width="2" fill="none"/>
+  <circle cx="11" cy="14" r="2.5" fill="#fff"/>
+    </g>
+    <text x="344" y="21" fill="#93e5dc" font-weight="bold" textLength="171" lengthAdjust="spacingAndGlyphs">Physics Sandbox</text>
+    <path d="M0 11L11 0H2M11 0v9" fill="none" stroke="#74bcff" stroke-linecap="round" stroke-width="2" transform="translate(529 9)"/>
+    <text x="250" y="53" text-anchor="end" font-size="18" fill="#8b9ab3">7</text>
+    <text x="271" y="53" fill="#c4cee0" font-size="18">Simulate gravity in your browser.</text>
+    <text x="250" y="83" text-anchor="end" font-size="18" fill="#7486a3">8</text>
+  </g>
+</svg>
