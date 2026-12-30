@@ -17,9 +17,9 @@
     <source media="(max-width: 680px)" srcset="./assets/editor/project-physics-compact.svg">
     <img src="./assets/editor/project-physics.svg" width="100%" align="top" alt="Physics Sandbox — Simulate gravity in your browser.">
   </picture></a>
-  <a href="https://github.com/dcc-ollao/serverless-product-starter"><picture>
+  <a href="./projects.md#project-template"><picture>
     <source media="(max-width: 680px)" srcset="./assets/editor/project-starter-compact.svg">
-    <img src="./assets/editor/project-starter.svg" width="100%" align="top" alt="Serverless Product Starter — React + TypeScript, optional Go API.">
+    <img src="./assets/editor/project-starter.svg" width="100%" align="top" alt="Project Template (private) — React, TypeScript and an optional Go API. Open the project overview.">
   </picture></a>
 </p>
 
