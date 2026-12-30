@@ -33,6 +33,22 @@ I build software from the data model to the interface. I work with TypeScript, R
 
 </details>
 
+## Outside work
+
+I write about [software and AI](https://madebydiego.dev/#notes) and build small projects to test ideas. Away from the keyboard, I shoot concerts and sports on a Canon R50, edit in Lightroom and train for strength.
+
+I’m into cars (I drive a manual Swift Sport), Chilean rap and fragrances. If you want to talk games, ask me about unusual ARAM builds, Teamfight Tactics or Pokémon.
+
+## Meet Murry
+
+<img align="left" src="./assets/murry.png" width="96" height="96" alt="Pixel portrait of Murry, my tabby cat with a white ruff and a single fang">
+
+This is Murry, my cat. I turned one of my photos of him into pixel art.
+
+That look? **Changes requested.**
+
+<br clear="left">
+
 <p align="center">
   <a href="https://madebydiego.dev/">madebydiego.dev ↗</a>
   &nbsp;·&nbsp;
